@@ -1,6 +1,6 @@
 # Toolshop Playwright Automation
 
-A Playwright test suite for the Toolshop demo app, covering the full user journey — from browsing and login, through favourites and checkout. Built as a hands-on project while learning UI automation with Python
+A Playwright test suite for the Toolshop demo app, covering the full user journey: from browsing and login, through favourites and checkout. Built as a hands-on project while learning UI automation with Python
 
 ## Stack
 - Python
