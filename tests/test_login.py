@@ -6,7 +6,7 @@ from playwright.sync_api import expect
 def test_login(page):
     log = LoginPage(page)
     log.goto()
-    log.login('testtest123@gmail.com', 'Testforpassword123!')
+    log.login('randommail123@gmail.com', 'Randompassword!20')
     page.wait_for_url('**/account**')
     assert 'account' in page.url
 
@@ -23,7 +23,7 @@ def test_show_pass(page):
 def test_login_wrong_pass(page):
     log = LoginPage(page)
     log.goto()
-    log.login('testtest123@gmail.com','wrongpassword')
+    log.login('randommail123@gmail.com','wrongpassword')
     expect(page.locator('.help-block')).to_be_visible()
     assert '/account' not in page.url
     expect(page.locator('.help-block')).to_have_text('Invalid email or password')
@@ -32,7 +32,7 @@ def test_login_wrong_pass(page):
 def test_login_wrong_mail_format(page):
     log = LoginPage(page)
     log.goto()
-    log.login('wrongmailformat', 'Testforpassword123!')
+    log.login('wrongmailformat', 'Randompassword!20')
     expect(page.locator('#email-error')).to_be_visible()
     assert '/login' in page.url
     expect(page.locator('#email-error')).to_have_text('Email format is invalid')

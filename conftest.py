@@ -5,6 +5,6 @@ from pages.login_page import LoginPage
 def logged(page):
     login = LoginPage(page)
     login.goto()
-    login.login('testtest123@gmail.com', 'Testforpassword123!')
+    login.login('randommail123@gmail.com', 'Randompassword!20')
     page.wait_for_url('**/account**')
     return page
