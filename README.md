@@ -26,3 +26,10 @@ py -m pytest
 - Language switching
 - Contact form (valid submission, validation errors)
 - Full checkout flow (add to cart, address auto-fill, payment)
+
+## Known limitation
+
+CI runs (GitHub Actions) currently time out when reaching practicesoftwaretesting.com — 
+the site appears to rate-limit or block requests from shared cloud/CI IP ranges. 
+All tests pass reliably when run locally. This is a known limitation of testing 
+against a public third-party demo site from CI, not an issue with the test suite itself.
